@@ -1,0 +1,22 @@
+services:
+  ros:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        ROS_DISTRO: ${ROS_DISTRO:-humble}
+    image: carla-ros2-dev:${ROS_DISTRO:-humble}
+    environment:
+      ROS_DISTRO: ${ROS_DISTRO:-humble}
+      CARLA_PROJECT_ROOT: /workspaces/CARLA_PROJECT_MIGRATE
+      CARLA_ROOT: /workspaces/CARLA_PROJECT_MIGRATE/CARLA_0.9.16
+      DISPLAY: ${DISPLAY}
+      QT_X11_NO_MITSHM: 1
+    volumes:
+      - ${CARLA_PROJECT_ROOT:-$HOME/CARLA/CARLA_PROJECT_MIGRATE}:/workspaces/CARLA_PROJECT_MIGRATE:rw
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    network_mode: host
+    stdin_open: true
+    tty: true
+    working_dir: /workspaces/CARLA_PROJECT_MIGRATE/carla_ros2_ws
+    command: bash

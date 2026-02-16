@@ -1,0 +1,22 @@
+# VCS and editor metadata
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Build outputs
+build/
+install/
+log/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Misc OS files
+.DS_Store

@@ -1,0 +1,12 @@
+# ROS2 / colcon artifacts
+build/
+install/
+log/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Editor folders
+.vscode/
+.idea/
