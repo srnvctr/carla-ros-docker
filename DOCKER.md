@@ -45,7 +45,7 @@ If you don't already have it:
 ```bash
 mkdir -p $CARLA_PROJECT_ROOT/ros2_bridge_ws/src
 cd $CARLA_PROJECT_ROOT/ros2_bridge_ws/src
-git clone --recurse-submodules https://github.com/ttgamage/carla-ros-bridge.git
+git clone --recurse-submodules https://github.com/ika-rwth-aachen/carla-ros-bridge.git
 ```
 
 ## 5) Build the Docker Image (GPU default, CPU fallback)
